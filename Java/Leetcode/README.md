@@ -2,6 +2,7 @@
 
 ## easy
 - [Move Zeroes](https://leetcode.com/problems/move-zeroes/description/) > 코드 최적화
+- [Time Needed to Buy Tickets](https://leetcode.com/problems/time-needed-to-buy-tickets/description/) > 한번 순회 방식으로
 
 ## Medium
 - [LRUCache](https://leetcode.com/problems/lru-cache)
