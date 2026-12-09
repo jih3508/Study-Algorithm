@@ -3,6 +3,7 @@
 ## easy
 - [Move Zeroes](https://leetcode.com/problems/move-zeroes/description/) > 코드 최적화
 - [Time Needed to Buy Tickets](https://leetcode.com/problems/time-needed-to-buy-tickets/description/) > 한번 순회 방식으로
+- [Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs/description/) > dp 정의 한 문장으로 먼저 적고 풀기
 
 ## Medium
 - [LRUCache](https://leetcode.com/problems/lru-cache)
