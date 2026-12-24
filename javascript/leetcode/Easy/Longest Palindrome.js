@@ -19,7 +19,7 @@ var longestPalindrome = function(s) {
         }
     }
 
-    # 가운데 자리는 하나뿐이라 홀수 글자가 몇 개든 +1은 한 번만
+    // 가운데 자리는 하나뿐이라 홀수 글자가 몇 개든 +1은 한 번만
     return hasOdd? length + 1 : length;
 };
 
